@@ -1,0 +1,9 @@
+{
+  "name": "nova-cloud-backend",
+  "version": "1.0.0",
+  "description": "NOVA CLOUD API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
